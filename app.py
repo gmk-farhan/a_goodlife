@@ -32,8 +32,6 @@ app.secret_key = os.environ.get("SECRET_KEY", "mykey")
 
 FOLDER = os.path.join(app.root_path, "static")
 
-with app.app_context():
-    db.create_all()
 #contact us page table contains name, email, and message
 class Contact(db.Model):
     __tablename__="contact"
@@ -191,6 +189,10 @@ def register():
 #             return render_template("login.html",msg=msg)
 #     else:
 #          print("error"), 404
+
+
+with app.app_context():
+    db.create_all()
 
 if __name__=="__main__": 
     app.run(debug=True)
