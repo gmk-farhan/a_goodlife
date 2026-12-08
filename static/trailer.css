@@ -202,5 +202,8 @@ hr{
     .team-link{
         gap: 30px;
     }
+    .festival{
+        display: block;
+    }
 }
 
