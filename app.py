@@ -28,11 +28,12 @@ app.config['SQLALCHEMY_DATABASE_URI'] = database_url
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
 db = SQLAlchemy(app)
-
 app.secret_key = os.environ.get("SECRET_KEY", "mykey")
 
 FOLDER = os.path.join(app.root_path, "static")
 
+with app.app_context():
+    db.create_all()
 #contact us page table contains name, email, and message
 class Contact(db.Model):
     __tablename__="contact"
