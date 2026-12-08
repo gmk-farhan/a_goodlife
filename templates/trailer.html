@@ -30,7 +30,7 @@
             Your browser does not support HTML video.
         </video>
     </section>
-         <!-- FILM CREDITS --> 
+    <!-- FILM CREDITS --> 
     <section class="credits">
         <div class="credits-heading">
             <div class="tagline">
@@ -43,12 +43,12 @@
         </div>
         <div class="list">
             <div class="item">
-                <span class="role">Lead Role</span>
-                <span class="name">Peter Damian</span>
-            </div>
-            <div class="item">
                 <span class="role">Director &amp; Writer</span>
                 <span class="name">Jacqueline Guzman</span>
+            </div>
+            <div class="item">
+                <span class="role">Lead Role</span>
+                <span class="name">Peter Damian</span>
             </div>
             <div class="item">
                 <span class="role">Producer</span>
@@ -114,6 +114,60 @@
             </div>
         </div>
     </section>
+    <!-- Events -->
+     <div class="events-heading">
+            <div class="tagline">
+                <span class="tag-line"></span>
+                Upcoming Events
+            </div>
+            <h2>
+                Film Festivals
+            </h2>
+    </div>
+     <section class="events">
+        <div class="festival">
+            <div class="date">
+                <img src="{{ url_for('static', filename='images/liff_date.png') }}" alt="liff date">
+            </div>
+            <div class="detailss">
+                <h3>Domestic</h3>
+                <h2>London Independent Film Festival</h2>
+                <p>Category: Best Experimental Short</p>
+                <button><a href="https://liff.org/" target="_blank">Know More</a></button>
+            </div>
+            <div class="image">
+                <img src="{{ url_for('static', filename='images/liff.jpg') }}" alt="london Independent film festival logo">
+            </div>
+        </div>
+        <div class="festival">
+            <div class="date">
+                <img src="{{ url_for('static', filename='images/eurpoe.png') }}" alt="europe festival date">
+            </div>
+            <div class="detailss">
+                <h3>Europe</h3>
+                <h2>International Short Film Festival Oberhausen</h2>
+                <p>Category: International Competition</p>
+                <button><a href="https://www.kurzfilmtage.de/en/" target="_blank">Know More</a></button>
+            </div>
+            <div class="image">
+                <img src="{{ url_for('static', filename='images/iko_europe.png') }}" alt="International Short Film Festival Oberhausen logo">
+            </div>
+        </div>
+        <div class="festival">
+            <div class="date">
+                <img src="{{ url_for('static', filename='images/maxico_date.png') }}" alt="maxico date">
+            </div>
+            <div class="detailss">
+                <h3>Maxico</h3>
+                <h2>Guanajuato International Film Festival</h2>
+                <p>Category: Fiction or Experimental Shorts</p>
+                <button><a href="https://giff.mx/tag/international/" target="_blank">Know More</a></button>
+            </div>
+            <div class="image">
+                <img src="{{ url_for('static', filename='images/giff.png') }}" alt="Guanajuato Independent film festival logo">
+            </div>
+        </div>
+     </section>
     <!-- interlink -->
     <section class="team-link">
                 <img src="{{ url_for('static', filename='images/BTS/team.png') }}" alt="All team members on the set">

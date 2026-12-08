@@ -90,7 +90,7 @@
 }
 
 .item {
-    min-height: 88px;
+    min-height: 65px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -99,7 +99,7 @@
 
 
 .item:hover {
-    background: rgba(27,136,176,0.05);
+    background: #e6f6fc;
     padding-left: 10px;
     padding-right: 10px;
 }
@@ -140,6 +140,52 @@ hr{
     background-color: #113344;
     height: 2px;
 }
+.festival{
+    /* border: 2px solid cadetblue; */
+    padding: 2%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    h2{
+        margin: 0;
+    }
+    img{
+        border-radius: 10px;
+        /* width: 20vw; */
+    }
+    button{
+        border: none;
+        padding: 14px 20px;
+        color: #fff; 
+        background: #113344;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+    a{
+        text-decoration: none;
+    }
+}
+.date{
+    width: 20%;
+    place-content: center;
+    img{
+        width: 10vw;
+    }
+}
+.detailss{
+    width: 60%;
+}
+.image{
+    width: 20%;
+}
+.festival:hover{
+    background:#e6f6fc;
+    padding-right: 2px;
+}
+.events-heading{
+    margin-left: 2%;
+}
+
 @media (max-width:900px) {
     .credits{
         display: block;
