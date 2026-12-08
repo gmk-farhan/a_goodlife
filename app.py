@@ -2,7 +2,8 @@ from flask import Flask , render_template, request, send_from_directory
 import os
 import re
 from flask_sqlalchemy import SQLAlchemy
-app=Flask(__name__)
+
+app = Flask(__name__)
 
 database_url = os.environ.get('DATABASE_URL')
 
@@ -10,17 +11,24 @@ if not database_url:
     raise RuntimeError("DATABASE_URL is missing in Render")
 
 # Force SQLAlchemy to use psycopg2
-for prefix in ('postgres://', 'postgresql://', 'postgresql+psycopg://'):
-    if database_url.startswith(prefix):
-        database_url = (
-            'postgresql+psycopg2://' +
-            database_url[len(prefix):]
-        )
-    break
-app.config['SQLALCHEMY_DATABASE_URI'] = os.environ.get('DATABASE_URL')
+if database_url.startswith('postgres://'):
+    database_url = database_url.replace(
+        'postgres://',
+        'postgresql+psycopg2://',
+        1
+    )
+elif database_url.startswith('postgresql://'):
+    database_url = database_url.replace(
+        'postgresql://',
+        'postgresql+psycopg2://',
+        1
+    )
+
+app.config['SQLALCHEMY_DATABASE_URI'] = database_url
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
-db=SQLAlchemy(app)
+db = SQLAlchemy(app)
+
 app.secret_key = os.environ.get("SECRET_KEY", "mykey")
 
 FOLDER = os.path.join(app.root_path, "static")
