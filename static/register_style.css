@@ -18,6 +18,7 @@ main{
 }
 form{
     line-height: 1.5;
+    font-size: 14px;
     input{
         height: 20px;
         width: 20vw;
@@ -33,6 +34,7 @@ form{
         border-radius: 10px;
         border: none;
         color: white;
+        font-size: 16px;
     }
     .clear{
         background-color: #e6e6e6;

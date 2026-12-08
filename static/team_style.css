@@ -95,16 +95,15 @@
     transition: all 0.3s ease;
     img{
         width: 25vw;
-        /* height: 70vh; */
+        /* height: 50vh; */
         /* border-radius: 5px; */
     }
 }
-/* .card-7 img{
-    height: 60vh;
+.card-7,.card-8{
+    img{
+    height: 50vh;
+    }
 }
-.card-8 img{
-    height: 60vh;
-} */
 .team-member:hover{
     transform: translateY(-10px);
     box-shadow: 0 15px 35px rgba(17, 51, 68, 0.09);
@@ -112,23 +111,29 @@
 .details{
     border-radius: 2px;
     position:relative;
-    bottom: 10px;
+    /* bottom: 10px; */
     padding: 2%;
     background-color:#113344;
-    h3{
+    .name{
         color: #1B88B0;
-        font-size: 20px;
+        font-size: 18px;
+        margin: 5px;
     }
     .role{
-        font-size: 18px;
+        color: #1B88B0;
+        font-size: 16px;
+        margin-top: 0;
     }
-    .bio{
+    p{
         color: #FFFFFF;
-        font: 14px;
+        font-size: 14px;
+        /* margin: 0; */
     }
 }
 .social-links a{
-        margin: 20px 20px 0 0;
+        /* margin: 20px 30px 0 0; */
+        margin: 5px auto;
+        margin-right: 30px;
         color: #FFFFFF;
         transition: all 0.3s ease;
 }
