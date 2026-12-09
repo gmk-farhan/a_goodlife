@@ -7,7 +7,9 @@ app = Flask(__name__)
 
 # use for vs code
 app.config['SQLALCHEMY_DATABASE_URI']='mysql+pymysql://root@localhost:3306/good_life?charset=utf8'
-
+db = SQLAlchemy(app)
+app.secret_key = "mykey"
+###
 # for render
 # database_url = os.environ.get('DATABASE_URL')
 # if not database_url:
@@ -21,9 +23,12 @@ app.config['SQLALCHEMY_DATABASE_URI']='mysql+pymysql://root@localhost:3306/good_
 # app.config['SQLALCHEMY_DATABASE_URI'] = database_url
 # app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
-db = SQLAlchemy(app)
 # app.secret_key = os.environ.get("SECRET_KEY", "mykey")
-app.secret_key = "mykey"
+
+
+# with app.app_context():
+#     db.create_all()
+###
 
 FOLDER = os.path.join(app.root_path, "static")
 
@@ -185,9 +190,6 @@ def register():
 #     else:
 #          print("error"), 404
 
-
-with app.app_context():
-    db.create_all()
 
 if __name__=="__main__": 
     app.run(debug=True)
