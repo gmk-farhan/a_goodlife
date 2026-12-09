@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://a-goodlife.onrender.com/</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://a-goodlife.onrender.com/story</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://a-goodlife.onrender.com/epk</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://a-goodlife.onrender.com/trailer</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://a-goodlife.onrender.com/bts</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://a-goodlife.onrender.com/filmmakers</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://a-goodlife.onrender.com/contact</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://a-goodlife.onrender.com/register</loc>
+       <lastmod>2026-12-09T19:15:26+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+</urlset>
