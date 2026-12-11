@@ -43,6 +43,8 @@ http://127.0.0.1:5000/
 
 Hosted link: https://a-goodlife.onrender.com/
 
+GitHub link: https://github.com/gmk-farhan/a_goodlife
+
 ## Sitemap
 a_goodlife/
 ├── app.py
@@ -93,3 +95,6 @@ Confirm Pass | Must match password
 - Designed and developed the Index (Home) Page.
 - Designed and developed the Contact Us Page.
 - Ensured consistent design, layout, and navigation across all pages.
+
+## Note
+The database hosted on Render is currently not functioning as expected. Please configure and integrate the database locally using VS Code and XAMPP to ensure full application functionality and reliable data management.
